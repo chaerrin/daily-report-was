@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+**/__pycache__
+**/*.pyc
+.env
+.env.*
+!.env.example
+*.log
+tests
+spec
+README.md
+docker-compose.yml
+.gitlab-ci.yml
+app/seeds/data/*.xlsx
